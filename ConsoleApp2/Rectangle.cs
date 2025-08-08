@@ -16,9 +16,6 @@
             return length * width;
         }
 
-        public override double GetPerimeter()
-        {
-            return 2 * (length + width);
-        }
+        
     }
 }

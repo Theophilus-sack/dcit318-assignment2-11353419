@@ -16,9 +16,6 @@ namespace ConsoleApp2
             return Math.PI * radius * radius;
         }
 
-        public override double GetPerimeter()
-        {
-            return 2 * Math.PI * radius;
-        }
+       
     }
 }

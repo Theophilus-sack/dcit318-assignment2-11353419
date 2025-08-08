@@ -20,8 +20,8 @@ namespace ConsoleApp2
             Console.WriteLine("\n--- Shapes ---");
             Shape circle = new Circle(5);
             Shape rectangle = new Rectangle(4, 6);
-            Console.WriteLine($"Circle: Area = {circle.GetArea():F2}, Perimeter = {circle.GetPerimeter():F2}");
-            Console.WriteLine($"Rectangle: Area = {rectangle.GetArea():F2}, Perimeter = {rectangle.GetPerimeter():F2}");
+            Console.WriteLine($"Circle: Area = {circle.GetArea():F2}");
+            Console.WriteLine($"Rectangle: Area = {rectangle.GetArea():F2}");
 
             // Task 3
             Console.WriteLine("\n--- Movable Objects ---");
